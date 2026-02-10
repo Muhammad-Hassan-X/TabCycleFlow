@@ -8,12 +8,6 @@
 
 Perfect for monitoring multiple dashboards, live feeds, or keeping sessions active across multiple tabs.
 
-## 📸 Screenshots
-
-|        Popup Interface        |          Settings Page           |
-| :---------------------------: | :------------------------------: |
-| _(Add popup screenshot here)_ | _(Add settings screenshot here)_ |
-
 ## ✨ Features
 
 - **Sequential Tab Switching:** Automatically cycle through your open tabs.
