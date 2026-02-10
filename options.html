@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>TabLoop Pro Settings</title>
+  <style>
+    body {
+      max-width: 600px;
+      margin: 40px auto;
+      padding: 0 20px;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+    }
+    .container {
+      background: #1e293b;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+      border: 1px solid #334155;
+    }
+    h1 {
+      color: #38bdf8;
+      margin-top: 0;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .setting-group {
+      margin-bottom: 25px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid #334155;
+    }
+    .setting-group:last-child { border: none; }
+    label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 600;
+      color: #94a3b8;
+    }
+    .input-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    input[type="number"], input[type="text"] {
+      background: #0f172a;
+      border: 1px solid #334155;
+      padding: 8px 12px;
+      border-radius: 6px;
+      color: #fff;
+      width: 80px;
+    }
+    input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      accent-color: #38bdf8;
+    }
+    .hint {
+      font-size: 12px;
+      color: #64748b;
+      margin-top: 4px;
+    }
+    button#saveBtn {
+      background: #38bdf8;
+      color: #0f172a;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 6px;
+      font-weight: 700;
+      cursor: pointer;
+      width: 100%;
+      margin-top: 10px;
+      transition: all 0.2s;
+    }
+    button#saveBtn:hover {
+      background: #7dd3fc;
+      transform: translateY(-1px);
+    }
+    .status-msg {
+      text-align: center;
+      margin-top: 15px;
+      font-size: 14px;
+      height: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>
+      <img src="icons/icon.svg" alt="logo" style="width: 32px; height: 32px;" />
+      TabLoop Pro Settings
+    </h1>
+    
+    <div class="setting-group">
+      <label>Auto Tab Switching</label>
+      <div class="input-row">
+        <input type="checkbox" id="autoSwitch">
+        <span>Enable switching every</span>
+        <input type="number" id="switchInterval" min="1">
+        <span>seconds</span>
+      </div>
+      <div class="hint">Alarms are limited to 1-minute minimum in some browser modes, but we'll try to push it.</div>
+    </div>
+
+    <div class="setting-group">
+      <label>Auto Page Refresh</label>
+      <div class="input-row">
+        <input type="checkbox" id="autoRefresh">
+        <span>Enable refresh every</span>
+        <input type="number" id="refreshInterval" min="5">
+        <span>seconds</span>
+      </div>
+      <div class="hint">Recommended minimum: 5-10 seconds to avoid high CPU.</div>
+    </div>
+
+    <button id="saveBtn">Save Configuration</button>
+    <div id="statusMsg" class="status-msg"></div>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>
