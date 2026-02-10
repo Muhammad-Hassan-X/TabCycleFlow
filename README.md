@@ -1,8 +1,18 @@
 # TabLoop Pro 🔄
 
+<p align="center">
+  <img src="icons/icon.svg" width="128" height="128" alt="TabLoop Pro Logo">
+</p>
+
 **TabLoop Pro** is a modern, high-performance browser extension (Manifest V3) designed to automate your browsing workflow. It allows you to cycle through open tabs and automatically refresh pages at user-defined intervals.
 
 Perfect for monitoring multiple dashboards, live feeds, or keeping sessions active across multiple tabs.
+
+## 📸 Screenshots
+
+|        Popup Interface        |          Settings Page           |
+| :---------------------------: | :------------------------------: |
+| _(Add popup screenshot here)_ | _(Add settings screenshot here)_ |
 
 ## ✨ Features
 
